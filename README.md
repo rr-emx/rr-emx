@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm Ema ^.^
 
-<!--
-**rr-emx/rr-emx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student moving from classroom fundamentals into building real-world projects!
 
-Here are some ideas to get you started:
+### Currently Working On
+* Building my first standalone project: **[Project Idea]** using [Language/Tool]
+* Practicing how to structure, test, and ship complete applications outside of school assignments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've Studied So Far
+* **Languages:** Java, C, C++, C#, Python
+* **Core Topics:** Algorithms, Object-Oriented Programming
+
+### Next Milestones
+* [ ] Ship my first small end-to-end project
+* [ ] Get comfortable with Git workflows and clean documentation
+* [ ] Build 3 small projects to explore different tools and frameworks
+
+### 📫 Connect
+* **Email / Social:** [rr.emx@outlook.com](mailto:rr.emx@outlook.com)
